@@ -9,6 +9,8 @@ on:
       - master
 jobs:
   build:
+    permissions:
+      contents: read
     if: github.repository == 'TheAlgorithms/C' # We only need this to run in our repository.
     runs-on: ubuntu-latest
     steps:
