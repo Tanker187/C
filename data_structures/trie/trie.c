@@ -175,7 +175,7 @@ int main() {
     }
 
     // insert all the words from the dictionary
-    while (1 == fscanf(fp, "%100s\n", word)) {
+    while (1 == fscanf(fp, "%99s", word)) {
         ret = trie_insert(root, word, strnlen(word, 100));
         if (-1 == ret) {
             fprintf(stderr, "Could not insert word into trie\n");
@@ -185,7 +185,7 @@ int main() {
 
     while (1) {
         printf("Enter keyword: ");
-        if (1 != scanf("%100s", word)) {
+        if (1 != scanf("%99s", word)) {
             break;
         }
 
